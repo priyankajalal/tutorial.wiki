@@ -1,3 +1,17 @@
+# Git Common Cmds
+git add .  ----> means all
+
+git add name
+
+git add -u  all updated files
+
+git add --help  
+
+git commit -m "comments"
+
+git push origin 
+
+# Creating a New Git Project
 echo "# tutorial" >> README.md
 
 git init
