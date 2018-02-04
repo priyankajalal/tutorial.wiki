@@ -7,10 +7,10 @@
 
 # mvn imp tutorial
 https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html
-
-mvn compile
-mvn test
-mvn package
+# mvn commands 
+* mvn compile
+* mvn test
+* mvn package
 
 
 
