@@ -52,3 +52,9 @@ Wait wait = new FluentWait(WebDriver reference)
 3.Implicit Wait is recommended to use when the elements are located with the time frame specified in implicit wait.
  Explicit Wait is recommended to use when the elements are taking long time to load and also for verifying the property of 
  the element like(visibilityOfElementLocated, elementToBeClickable,elementToBeSelected).
+
+## Difference between explicit wait and Fluent wait.
+In Explicit wait, you can use some set of existing precondition to wait like:
+Wait till element is not visible, wait till element is not clickable, Wait till presence of element located and so on.
+In Fluent wait, you can customize the apply method and you can write your own conditions based on your requirement.
+
